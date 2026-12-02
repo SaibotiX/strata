@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>strata</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="newtab.css">
+<script src="newtab.js" defer></script>
+</head>
+<body>
+<main aria-live="polite">
+  <h1><img src="icon.svg" alt="" width="40" height="40">strata</h1>
+  <div id="here">
+    <form id="ask" method="get" role="search">
+      <input name="q" type="search" placeholder="Name a thing" aria-label="Name a thing to find" autocomplete="off" required>
+      <button type="submit">Ask</button>
+    </form>
+    <p><a id="start">Open strata</a></p>
+  </div>
+  <div id="away" hidden>
+    <h2>strata is not running</h2>
+    <p>Run <code>strata</code> in a terminal.
+      The search box comes back by itself.</p>
+    <p class="small">strata for Firefox looks for strata on this computer, at <span id="address"></span>.</p>
+  </div>
+</main>
+</body>
+</html>

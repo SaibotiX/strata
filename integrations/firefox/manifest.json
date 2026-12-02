@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "strata for Firefox",
+  "version": "0.1.0",
+  "description": "Ask strata from the address bar and from a new tab. strata is a program on your own computer; this add-on only connects Firefox to it.",
+  "icons": {
+    "48": "icon.svg",
+    "96": "icon.svg"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "strata@example.org",
+      "strict_min_version": "160.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "host_permissions": ["http://127.0.0.1/*"],
+  "chrome_settings_overrides": {
+    "search_provider": {
+      "name": "strata",
+      "keyword": "@strata",
+      "search_url": "http://127.0.0.1:7872/search?q={searchTerms}",
+      "is_default": true
+    }
+  },
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  }
+}

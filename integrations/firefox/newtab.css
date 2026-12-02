@@ -1,0 +1,56 @@
+/* The new tab in strata's built-in colours and type (internal/server/ui/style.css). A theme the
+   user chose inside strata does not reach this page: it belongs to Firefox, not to strata. */
+
+:root {
+  color-scheme: light dark;
+  --paper: #f7f3ec;
+  --ink: #221f1b;
+  --muted: #6d665c;
+  --line: #e0d8ca;
+  --accent: #9c4a22;
+  --accent-ink: #fffaf3;
+  --focus: #1f5fbf;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #171619;
+    --ink: #ece7dd;
+    --muted: #a39c8f;
+    --line: #37343b;
+    --accent: #e39a66;
+    --accent-ink: #1b1512;
+    --focus: #8ab4ff;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+main { max-width: 36rem; margin: 22vh auto 0; padding: 0 1.25rem; text-align: center; }
+
+h1, h2 {
+  margin: 0;
+  font-family: ui-serif, serif;
+  font-weight: 600;
+  line-height: 1.2;
+}
+h1 { display: flex; align-items: center; justify-content: center; gap: 0.6rem; font-size: 2.2rem; }
+h2 { margin-top: 1.75rem; font-size: 1.25rem; }
+p { margin: 0.75rem 0 0; }
+.small { color: var(--muted); font-size: 0.875rem; }
+code { font-family: ui-monospace, monospace; font-size: 0.9em; }
+
+form { display: flex; gap: 0.4rem; margin-top: 1.75rem; }
+input, button { font: inherit; font-size: 1.1rem; border-radius: 8px; padding: 0.7rem 1rem; }
+input { flex: 1; min-width: 0; color: var(--ink); background: var(--paper); border: 1px solid var(--line); }
+button { cursor: pointer; color: var(--accent-ink); background: var(--accent); border: 1px solid var(--accent); }
+
+a { color: var(--accent); text-underline-offset: 2px; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }

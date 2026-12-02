@@ -1,0 +1,14 @@
+{
+  "policies": {
+    "SearchEngines": {
+      "Add": [
+        {
+          "Name": "strata",
+          "URLTemplate": "http://127.0.0.1:7872/search?q={searchTerms}",
+          "Alias": "@strata"
+        }
+      ],
+      "Default": "strata"
+    }
+  }
+}

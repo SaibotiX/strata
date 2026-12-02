@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="strata">
+  <clipPath id="c"><rect width="32" height="32" rx="7"/></clipPath>
+  <g clip-path="url(#c)">
+    <rect width="32" height="32" fill="#ecdfc6"/>
+    <path d="M0 9Q8 6 16 9T32 8V17Q24 14 16 16T0 16Z" fill="#d3a55b"/>
+    <path d="M0 16Q8 18 16 16T32 17V25Q24 22 16 24T0 23Z" fill="#a9592f"/>
+    <path d="M0 23Q8 25 16 24T32 25V32H0Z" fill="#4b3a3a"/>
+  </g>
+</svg>
